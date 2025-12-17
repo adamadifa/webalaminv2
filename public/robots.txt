@@ -1,0 +1,13 @@
+# *
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /formulirpendaftaran
+Disallow: /konfirmasipembayaran
+Disallow: /api/*
+
+# Host
+Host: https://persis80alamin.com
+
+# Sitemaps
+Sitemap: https://persis80alamin.com/sitemap.xml

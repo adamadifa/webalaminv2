@@ -1,0 +1,25 @@
+{
+  "uid": "nextjs-app",
+  "append": true,
+  "watch": false,
+  "script": "npm",
+  "args": ["start"],
+  "sourceDir": ".",
+  "logFile": "./logs/forever.log",
+  "outFile": "./logs/out.log",
+  "errFile": "./logs/err.log",
+  "minUptime": "10s",
+  "max": 3,
+  "killTree": true
+}
+
+
+
+
+
+
+
+
+
+
+

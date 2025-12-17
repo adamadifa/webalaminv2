@@ -1,0 +1,33 @@
+# .htaccess untuk reverse proxy ke Node.js (jika diperlukan)
+# Rename file ini menjadi .htaccess jika hosting menggunakan Apache dengan mod_proxy
+
+# Enable rewrite engine
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  
+  # Proxy ke Node.js server
+  # Ganti PORT dengan port yang digunakan oleh Node.js app
+  RewriteRule ^(.*)$ http://localhost:3000/$1 [P,L]
+  
+  # Atau jika menggunakan proxy pass
+  # ProxyPass / http://localhost:3000/
+  # ProxyPassReverse / http://localhost:3000/
+</IfModule>
+
+# Security headers (optional)
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set X-XSS-Protection "1; mode=block"
+</IfModule>
+
+
+
+
+
+
+
+
+
+
+
